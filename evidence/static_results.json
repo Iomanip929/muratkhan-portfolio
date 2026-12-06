@@ -1,0 +1,50 @@
+[
+  {
+    "check": "All three dictionaries present",
+    "status": "PASS"
+  },
+  {
+    "check": "Dictionary key parity",
+    "status": "PASS"
+  },
+  {
+    "check": "All localized elements and accessibility labels have nonempty strings",
+    "status": "PASS"
+  },
+  {
+    "check": "Default HTML matches English dictionary",
+    "status": "PASS"
+  },
+  {
+    "check": "Navigation anchors resolve to unique sections",
+    "status": "PASS"
+  },
+  {
+    "check": "Local script and stylesheet references exist",
+    "status": "PASS"
+  },
+  {
+    "check": "Single H1, main, labelled nav, language group",
+    "status": "PASS"
+  },
+  {
+    "check": "UTF-8 and English default document language",
+    "status": "PASS"
+  },
+  {
+    "check": "No form and supplied HTTPS GitHub link present",
+    "status": "PASS"
+  },
+  {
+    "check": "JavaScript syntax valid",
+    "status": "PASS"
+  },
+  {
+    "check": "All source files total below 200KB",
+    "status": "PASS"
+  },
+  {
+    "check": "No HTML injection API or third-party runtime references",
+    "status": "PASS"
+  }
+]

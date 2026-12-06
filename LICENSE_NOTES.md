@@ -1,0 +1,1 @@
+Website source generated with ChatGPT from student-supplied requirements; student to review and choose redistribution terms. No third-party runtime library, borrowed photo, icon file, or external font is bundled. Native browser elements and original CSS decoration are used. Personal biography supplied by the student; do not reuse it for another person's portfolio.

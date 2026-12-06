@@ -1,0 +1,19 @@
+﻿Test ID,Acceptance criteria,Test,Expected,Observed,Status,Evidence
+TC-01,AC-01,"Home, education and learning navigation",Approved content visible,Source: all nav anchors resolve; browser execution pending.,PARTIAL,static_results.json / source inspection
+TC-02,AC-02,Projects and activities navigation,Approved descriptions and links visible,Source: project and activities sections exist; visual/manual check pending.,PARTIAL,static_results.json / source inspection
+TC-03,AC-03,Contact and privacy inspection,Safe contact path; no private information,Source: GitHub HTTPS href and privacy text; external link not verified.,PARTIAL,static_results.json / source inspection
+TC-04,AC-04,English switch,"English labels, title, lang and section correct",Dictionary and default HTML parity confirmed; browser switch pending.,PARTIAL,static_results.json / source inspection
+TC-05,AC-04,Kazakh switch,"Kazakh labels, title, lang and section correct",Dictionary key parity and nonempty text confirmed; browser switch pending.,PARTIAL,static_results.json / source inspection
+TC-06,AC-04,Russian switch,"Russian labels, title, lang and section correct",Dictionary key parity and nonempty text confirmed; browser switch pending.,PARTIAL,static_results.json / source inspection
+TC-07,AC-05,Reload after language change,Preference restored,,NOT RUN,
+TC-08,AC-05,Unsupported language and blocked storage,English fallback or functional session switch; no crash,,NOT RUN,
+TC-09,AC-06,360px mobile layout,No horizontal overflow; usable controls,,NOT RUN,
+TC-10,AC-06,768px and 1440px layout,No horizontal overflow; readable content,,NOT RUN,
+TC-11,AC-07,Keyboard navigation and focus,Controls reachable and focus visible,,NOT RUN,
+TC-12,AC-07,Accessibility scan and contrast review,No confirmed essential accessibility failures,"Source semantic checks passed; keyboard, contrast and full accessibility audit pending.",PARTIAL,static_results.json / source inspection
+TC-13,AC-08,"HTTPS, assets and mixed content",HTTPS valid and essential assets load,,NOT RUN,
+TC-14,AC-08,Secret/dependency/size inspection,No secrets or unsafe insertion; source budget met,Source size and syntax checks passed; browser/secret review pending.,PARTIAL,static_results.json / source inspection
+TC-15,AC-09,Repository and documentation,Separated code and instructions present,Source files and repository instructions present; Git history pending.,PARTIAL,static_results.json / source inspection
+TC-16,AC-01;AC-04;AC-06,Second browser compatibility,"Navigation, translations and layout function",,NOT RUN,
+TC-17,AC-01;AC-02;AC-03;AC-04;AC-06,Independent manual tester,"Record actual observations, feedback and corrections",,NOT RUN,
+TC-18,AC-03,Form applicability,N/A if no form exists; verify approved contact link instead,No contact form by design; form validation N/A.,N/A,static_results.json / source inspection

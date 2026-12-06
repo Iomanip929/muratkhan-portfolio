@@ -1,0 +1,6 @@
+Public HTTPS URL: PENDING actual deployment
+Final commit identifier: PENDING actual repository release
+Launch date: PENDING
+Test credentials: Not applicable (no login planned)
+Known limitations: No server-side contact form or authentication (design scope); add actual hosting or test limitations after launch.
+DO NOT submit this draft as a final demo record.
