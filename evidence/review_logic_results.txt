@@ -1,0 +1,7 @@
+PASS First visit does not write storage; selection writes once
+PASS Saved Russian restores without writing
+PASS Invalid storage and blocked storage handled
+PASS Missing meta and label handled without exception
+PASS Missing dictionary warns and retains hidden switcher
+PASS Localized accessible logo name
+6 logic tests passed (mock DOM/storage, not browser tests).

@@ -56,7 +56,8 @@ window.PORTFOLIO_CONTENT = {
     "contactdesc": "Find my public work and professional profile on GitHub.",
     "privacy": "Privacy",
     "privacynote": "This site has no contact form or analytics. Only your language preference is stored locally when available. The hosting service and GitHub have their own privacy practices. Private identifiers and personal documents are not published.",
-    "footer": "Muratkhan · Personal learning portfolio"
+    "footer": "Muratkhan · Personal learning portfolio",
+    "brandlabel": "Muratkhan, Home"
   },
   "kk": {
     "title": "Muratkhan | Оқу портфолиосы",
@@ -106,7 +107,7 @@ window.PORTFOLIO_CONTENT = {
     "basket": "Баскетбол",
     "achievements": "Жетістіктер мен қатысу",
     "icpc": "ICPC қатысушысының марапаты",
-    "cedar": "Cedar Point мекемесіндегі ай қызметкері",
+    "cedar": "Cedar Point мекемесіндегі айдың үздік қызметкері",
     "district": "Информатикадан аудандық жарыста екінші орын сертификаты",
     "futuredesc": "Менің үш мақсатым.",
     "goal1": "Осы портфолио жобасын аяқтау",
@@ -115,7 +116,8 @@ window.PORTFOLIO_CONTENT = {
     "contactdesc": "GitHub-тағы ашық жұмыстарым мен кәсіби профилімді қараңыз.",
     "privacy": "Құпиялылық",
     "privacynote": "Бұл сайтта байланыс формасы мен аналитика жоқ. Мүмкін болғанда тек тіл таңдауы браузерде сақталады. Хостинг пен GitHub-тың жеке құпиялылық ережелері бар. Жеке идентификаторлар мен құжаттар жарияланбайды.",
-    "footer": "Muratkhan · Жеке оқу портфолиосы"
+    "footer": "Muratkhan · Жеке оқу портфолиосы",
+    "brandlabel": "Muratkhan, Басты бет"
   },
   "ru": {
     "title": "Muratkhan | Учебное портфолио",
@@ -174,6 +176,7 @@ window.PORTFOLIO_CONTENT = {
     "contactdesc": "Мои публичные работы и профессиональный профиль доступны на GitHub.",
     "privacy": "Конфиденциальность",
     "privacynote": "На сайте нет формы обратной связи или аналитики. При возможности в браузере сохраняется только выбор языка. У хостинга и GitHub собственные правила конфиденциальности. Личные идентификаторы и документы не публикуются.",
-    "footer": "Muratkhan · Личное учебное портфолио"
+    "footer": "Muratkhan · Личное учебное портфолио",
+    "brandlabel": "Muratkhan, Главная"
   }
 };

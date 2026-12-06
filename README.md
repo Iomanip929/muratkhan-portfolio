@@ -5,7 +5,7 @@ A static, three-language portfolio for KBTU Software Engineering TSIS 01. The ow
 From the repository root: `python3 -m http.server 8000 --directory site`, then open `http://localhost:8000`.
 
 ## Deploy
-Upload only the contents of `site/` into InfinityFree `htdocs/` (index.html and assets/). Do not upload docs, logs or evidence to the website. Check HTTPS, all three languages, anchors and mobile layout. Record the public URL and actual release commit in `evidence/04_Demo_DRAFT.txt`.
+Run `python3 build_release.py` and upload only `release/index.html` into InfinityFree `htdocs/`. The separate source files remain the maintained version; do not edit the generated release by hand. Do not upload docs, logs or evidence to the website. Check HTTPS, all three languages, anchors and mobile layout. Record the public URL and actual release commit in `evidence/04_Demo_DRAFT.txt`.
 
 ## Structure
 - `site/index.html`: semantic HTML with English fallback
@@ -19,4 +19,5 @@ Upload only the contents of `site/` into InfinityFree `htdocs/` (index.html and 
 - `evidence/`: test observations and local screenshots
 
 ## Checks
+Run `python3 tests/static_check.py` (requires beautifulsoup4 and Node.js) before generating the release.
 Install Playwright in a local Python environment, then run `python tests/check.py` with a Chromium browser installed (set CHROMIUM_PATH if needed). Manual checks, second browser, independent tester, actual deployment and final reflection must be completed by the student. No third-party runtime code or images are bundled. System fonts and native browser controls are used.

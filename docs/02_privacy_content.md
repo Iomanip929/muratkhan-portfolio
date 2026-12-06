@@ -5,6 +5,7 @@ All published biography entries are student-provided, not independently verified
 | title | Muratkhan | Learning portfolio | Muratkhan | Оқу портфолиосы | Muratkhan | Учебное портфолио | AI-assisted copy / public; review required |
 | description | Muratkhan’s education, projects, interests and goals. | Muratkhan: білімі, жобалары, қызығушылықтары және мақсаттары. | Образование, проекты, интересы и цели Muratkhan. | AI-assisted copy / public; review required |
 | skip | Skip to content | Мазмұнға өту | Перейти к содержанию | AI-assisted copy / public; review required |
+| brandlabel | Muratkhan, Home | Muratkhan, Басты бет | Muratkhan, Главная | AI-assisted / public |
 | navlabel | Main navigation | Негізгі навигация | Основная навигация | AI-assisted copy / public; review required |
 | langlabel | Select language | Тілді таңдау | Выбор языка | AI-assisted copy / public; review required |
 | home | Home | Басты бет | Главная | AI-assisted copy / public; review required |
@@ -49,7 +50,7 @@ All published biography entries are student-provided, not independently verified
 | basket | Basketball | Баскетбол | Баскетбол | Student-provided / public |
 | achievements | Achievements & participation | Жетістіктер мен қатысу | Достижения и участие | AI-assisted copy / public; review required |
 | icpc | ICPC participation award | ICPC қатысушысының марапаты | Награда за участие в ICPC | Student-provided / public |
-| cedar | Employee of the Month at Cedar Point | Cedar Point мекемесіндегі ай қызметкері | Сотрудник месяца в Cedar Point | Student-provided / public |
+| cedar | Employee of the Month at Cedar Point | Cedar Point мекемесіндегі айдың үздік қызметкері | Сотрудник месяца в Cedar Point | Student-provided / public |
 | district | Second-place certificate in district computer science competition | Информатикадан аудандық жарыста екінші орын сертификаты | Сертификат за второе место в районном соревновании по информатике | Student-provided / public |
 | futuredesc | Three goals I am working toward. | Менің үш мақсатым. | Три цели, к которым я стремлюсь. | AI-assisted copy / public; review required |
 | goal1 | Complete this portfolio project | Осы портфолио жобасын аяқтау | Завершить этот проект-портфолио | Student-provided / public |
