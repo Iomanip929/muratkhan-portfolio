@@ -1,0 +1,15 @@
+sequenceDiagram
+ actor Visitor
+ participant UI as Portfolio UI
+ participant Locale as Language controller
+ participant Data as Locale dictionary
+ participant Store as Browser storage
+ Visitor->>UI: Select language
+ UI->>Locale: Request kk, ru or en
+ Locale->>Data: Read translated strings
+ Data-->>Locale: Valid locale content
+ Locale->>UI: Update labels, metadata, lang; preserve section
+ opt Storage available
+ Locale->>Store: Save language preference
+ end
+ UI-->>Visitor: Display localized portfolio

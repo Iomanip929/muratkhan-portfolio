@@ -1,0 +1,11 @@
+flowchart LR
+ V[Visitor browser] --> H[Semantic HTML / navigation]
+ H --> C[CSS responsive layout]
+ H --> J[JS language controller]
+ J --> D[Translation dictionary]
+ J --> S[(Local language preference)]
+ H --> L[Approved external professional link]
+ F[InfinityFree HTTPS static host] --> H
+ F --> C
+ F --> J
+ F --> D
